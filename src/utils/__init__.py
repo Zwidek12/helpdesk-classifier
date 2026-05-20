@@ -1,0 +1,1 @@
+"""Narzędzia wspólne: konfiguracja, logowanie."""

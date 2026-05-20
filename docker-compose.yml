@@ -1,0 +1,13 @@
+# Faza 8: uruchomienie API z wytrenowanym modelem i plikami data/processed z hosta.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Checkpoint (np. models/checkpoints/run_*) + opcjonalnie TRAINED_MODEL_PATH
+      - ./models/checkpoints:/app/models/checkpoints:ro
+      - ./data/processed:/app/data/processed:ro
+    restart: unless-stopped

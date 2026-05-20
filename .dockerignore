@@ -1,0 +1,33 @@
+# Środowiska lokalne i cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Artefakty build / VCS
+.git/
+.gitignore
+*.egg-info/
+dist/
+build/
+
+# Logi i notatki
+logs/
+*.log
+.ipynb_checkpoints/
+
+# Duże dane — montowane wolumenami (docker-compose)
+data/raw/
+data/processed/
+models/checkpoints/
+
+# Raporty lokalne
+reports/
+
+# IDE
+.idea/
+.vscode/
